@@ -39,6 +39,8 @@ I earned my Engineer's Degree in Robotics and Automation Engineering from the De
 - Teleoperation
 - Shared control under communication delay
 - Human-robot collaboration
+- Deep reinforcement learning for UAV
+- multi-agent systems
   
 My recent work includes [lookahead-based path tracking for a three-wheel swerve-drive robot]({{ '/projects' | relative_url }}) (under review at RAAI 2026) and [an autonomous indoor delivery robot]({{ '/projects' | relative_url }}) (thesis, 2026). I am currently working on shared control for teleoperated mobile robots under communication delay.
 
