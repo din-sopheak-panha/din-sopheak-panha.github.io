@@ -14,7 +14,7 @@ permalink: /projects/
 <p>Draw in the air with your finger and place 3D shapes around you, seen through a camera worn on the head. Hand tracking finds the hand and its 21 points in every frame, and ORB-SLAM3 tracks the camera so the drawings stay in their place in the room while you walk around them. V1 drew in the camera picture only, so the drawings moved with the head. V2 adds ORB-SLAM3, so they stay fixed in the room.</p>
 <p><b>Status:</b> In progress</p>
 <p><b>Date:</b> 2026</p>
-<p><b>Hardware:</b> UGREEN USB camera worn on the head (1280x720), MSI Cyborg 15 laptop with an RTX 5050 GPU</p>
+<p><b>Hardware:</b> UGREEN USB camera (1280x720), MSI Cyborg 15 laptop with an RTX 5050 GPU</p>
 <p><b>Software:</b> Ubuntu 22.04, C++, OpenCV 4.14 with CUDA, MediaPipe palm detection and hand landmark models (run with OpenCV DNN), ORB-SLAM3 (monocular)</p>
 <p><b>Results:</b></p>
 <ul>
