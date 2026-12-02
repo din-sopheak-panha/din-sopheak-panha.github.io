@@ -25,7 +25,10 @@ permalink: /projects/
 <li>ORB-SLAM3 runs in its own thread, so the drawing stays smooth while the camera is tracked.</li>
 <li>Shapes no longer stretch when they leave the camera view, and many shapes in the room no longer slow it down.</li>
 </ul>
-<p><b>Videos:</b> <a href="https://vt.tiktok.com/ZSsX6y8eE/">AirSketch V1 on TikTok</a>, <a href="https://vt.tiktok.com/ZSsX6SPq3/">AirSketch V2 (with ORB-SLAM3) on TikTok</a></p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-4); margin-top: var(--space-4);">
+<iframe src="https://www.youtube-nocookie.com/embed/Wv-bfQ5rJCg" title="AirSketch V2 with ORB-SLAM3" style="width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/WdE1AHQkPxo" title="AirSketch V1" style="width: 100%; max-width: 315px; aspect-ratio: 9 / 16; border: 0; border-radius: 8px;" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+</div>
 </div>
 
 <div class="section-card" markdown="0">
