@@ -9,6 +9,26 @@ permalink: /projects/
 ## Active Projects
 
 <div class="section-card" markdown="0">
+<h3>AirSketch: Drawing in the Air with Hand Tracking</h3>
+<p class="text-muted">Independent project</p>
+<p>Draw in the air with your finger and place 3D shapes around you, seen through a camera worn on the head. Hand tracking finds the hand and its 21 points in every frame, and ORB-SLAM3 tracks the camera so the drawings stay in their place in the room while you walk around them. V1 drew in the camera picture only, so the drawings moved with the head. V2 adds ORB-SLAM3, so they stay fixed in the room.</p>
+<p><b>Status:</b> In progress</p>
+<p><b>Date:</b> 2026</p>
+<p><b>Hardware:</b> UGREEN USB camera worn on the head (1280x720), MSI Cyborg 15 laptop with an RTX 5050 GPU</p>
+<p><b>Software:</b> Ubuntu 22.04, C++, OpenCV 4.14 with CUDA, MediaPipe palm detection and hand landmark models (run with OpenCV DNN), ORB-SLAM3 (monocular)</p>
+<p><b>Results:</b></p>
+<ul>
+<li>Draw lines in the air with the index finger, smoothed with a One Euro filter.</li>
+<li>Lit 3D shapes (cube, pyramid and sphere) that are hidden correctly behind the hand.</li>
+<li>A floating 3D tool menu (draw, move, rotate, erase and the three shapes), opened by showing five fingers for 2 seconds.</li>
+<li>Pinch with the thumb and index finger and move to scale an object, or use two hands to zoom.</li>
+<li>ORB-SLAM3 runs in its own thread, so the drawing stays smooth while the camera is tracked.</li>
+<li>Shapes no longer stretch when they leave the camera view, and many shapes in the room no longer slow it down.</li>
+</ul>
+<p><b>Videos:</b> <a href="https://vt.tiktok.com/ZSsX6y8eE/">AirSketch V1 on TikTok</a>, <a href="https://vt.tiktok.com/ZSsX6SPq3/">AirSketch V2 (with ORB-SLAM3) on TikTok</a></p>
+</div>
+
+<div class="section-card" markdown="0">
 <h3>Shared Control Teleoperation of a Mobile Robot under Communication Delay</h3>
 <p class="text-muted">Independent research</p>
 <p>A mobile robot driven remotely by a human, where the robot helps avoid collisions while the commands and sensor data arrive late. The project builds on the paper "Collision Avoidance with the Novel Advanced Shared Smooth Control in Teleoperated Mobile Robot Vehicles" (Electronics, 2026).</p>
@@ -183,4 +203,3 @@ permalink: /projects/
 <img src="/images/smart-plant-co2.png" alt="CO2 level over a 20-minute indoor test" style="width: 100%; border-radius: 8px;" loading="lazy">
 </div>
 </div>
-
