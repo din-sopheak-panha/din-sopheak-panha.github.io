@@ -37,7 +37,8 @@ I earned my Engineer's Degree in Robotics and Automation Engineering from the De
 - Mobile robot autonomy: navigation and path tracking
 - Human-robot interaction: teleoperation and shared control under communication delay
   
-My recent work includes [lookahead-based path tracking for a three-wheel swerve-drive robot]({{ '/projects' | relative_url }}) (accepted at RAAI 2026) and [an autonomous indoor delivery robot]({{ '/projects' | relative_url }}) (thesis, 2026). I am currently working on shared control for teleoperated mobile robots under communication delay.
+My recent work includes [lookahead-based path tracking for a three-wheel swerve-drive robot]({{ '/projects' | relative_url }}) (accepted at RAAI 2026) and [an autonomous indoor delivery robot]({{ '/projects' | relative_url }}) (thesis, 2026). My recent work includes [lookahead-based path tracking for a three-wheel swerve-drive robot]({{ '/projects' | relative_url }}) (accepted at RAAI 2026) and [an autonomous indoor delivery robot]({{ '/projects' | relative_url }}) (thesis, 2026). I am currently working on [AirSketch]({{ '/projects' | relative_url }}), a system that lets me draw in the air and place 3D shapes around me with hand tracking, using a head-worn camera and ORB-SLAM3 so the drawings stay in place.
+
 
 ## Current work
 
