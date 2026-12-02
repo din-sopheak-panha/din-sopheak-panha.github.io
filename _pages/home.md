@@ -44,7 +44,7 @@ My recent work includes [lookahead-based path tracking for a three-wheel swerve-
 
 <div class="section-card" markdown="0">
 <ul>
-<li><b>AirSketch:</b> an independent project on drawing in the air and placing 3D shapes with hand tracking, using a head-worn camera, C++, OpenCV and ORB-SLAM3 so the drawings stay in place.</li>
+<li><b>AirSketch:</b> an independent project on drawing in the air and placing 3D shapes with hand tracking, using a monocular RGB camera, C++, OpenCV and ORB-SLAM3 so the drawings stay in place.</li>
 <li><b>Solar tracking system:</b> building a solar tracking system and a management system with the ESP32, supported by STEAMING Cambodia.</li>
 </ul>
 </div>
